@@ -25,7 +25,7 @@ checkbox.checked? # true
 ### select list
 
 ```crystal
-select_list = browser.selec_list(id: "states")
+select_list = browser.select_list(id: "states")
 select_list.select(/^United States/)
 select_list.value # United States of America
 
